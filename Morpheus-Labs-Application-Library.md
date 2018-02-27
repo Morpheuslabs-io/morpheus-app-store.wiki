@@ -42,7 +42,7 @@ Assumes that the company that the platform users belongs to has subscribed a sta
 
 * The smart contract will record the following info in the blockchain: publisher info including proof of expertise of publishers; published applications including metadata and price info; subscriber info;  application publish and subscribe transactions including token transactions;
 * The benefit of using the smart contract here: recorded data and smart contract conditions are immutable and transparent
-* A smart contract will be implemented on Ethereum
+* The smart contract will be implemented on Ethereum
 
 ### Considerations of interfacing with Membership Management module
 
