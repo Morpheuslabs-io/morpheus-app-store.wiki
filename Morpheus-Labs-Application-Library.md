@@ -32,7 +32,7 @@ Assumes that the company that the platform users belongs to has subscribed a sta
 1. The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
 1. The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
 
-### Use case scenario 2 - Search application
+### Use case scenario 2 - Search an application
 
 1. A platform user logins to the Platform Dashboard
 1. Navigate to Application Library
@@ -75,7 +75,5 @@ Morpheus Labs will receive and review the request based on predefined and publis
 ### Considerations of using Smart Contract in Application Library
 
 * The smart contract will record the following info in the blockchain: publisher info including proof of expertise of publishers; published applications including metadata and price info; subscriber info;  application publish and subscribe transactions including token transactions;
-* The benefit of using the smart contract here: recorded data and smart contract conditions are immutable and transparent
-* The smart contract will be implemented on Ethereum
-
-### Considerations of interfacing with Membership Management module
+* The benefit of using the smart contract here: recorded data and smart contract conditions are immutable and transparent; secured payments using tokens
+* The smart contract will be implemented on Ethereum in the current design
