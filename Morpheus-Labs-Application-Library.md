@@ -27,10 +27,10 @@ Assumes that the company that the platform users belongs to has subscribed a sta
 1. A platform user logins to the Platform Dashboard
 1. Navigate to Application Library
 1. Display the Application Library Dashboard (Applications are categorized by different types of blockchain, such as Ethereum, HyperLedger Fabric, NEM, Multichain, etc.)
-Explore applications and click an application to view the details about the application, rating of the publishers.
-Download for Trial. The Application Library will record the user has downloaded the application for trial and start counting based on the trial duration set by the publisher for the application.
-The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
-The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
+1. Explore applications and click an application to view the details about the application, rating of the publishers.
+1. Download for Trial. The Application Library will record the user has downloaded the application for trial and start counting based on the trial duration set by the publisher for the application.
+1. The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
+1. The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
 
 
 
