@@ -63,11 +63,11 @@ Morpheus Labs will receive and review the request based on predefined and publis
 
 1. A platform user logins to the Platform Dashboard
 1. Navigate to Application Library
-1. The trial aplDisplay the Application Library Dashboard (Applications are categorized by different types of blockchain, such as Ethereum, HyperLedger Fabric, NEM, Multichain, etc.)
-1. Explore applications and click an application to view the details about the application, rating of the publishers.
-1. Download for Trial. The Application Library will record the user has downloaded the application for trial and start counting based on the trial duration set by the publisher for the application.
-1. The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
-1. The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
+1. The trial application(s) will be displayed in Application Library.
+1. Select the application that to subscribe and click on the application to confirm the subscription (with the subscription fee, term and condition info).
+1. Once the subscription has been confirmed. The subscription fee (in MITx tokens) will be transferred to the publisher's wallet address from the user wallet address, and the commission fee (in MITx tokens) will be transferred from publisher's wallet address to Morpheus Labs wallet address.
+1. Once the payment has been completed successfully, the application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
+1. The platform user will start using the application in the platform's CDE (Cloud Development Environment)
 
 
 ## Design Explained
@@ -79,6 +79,3 @@ Morpheus Labs will receive and review the request based on predefined and publis
 * The smart contract will be implemented on Ethereum
 
 ### Considerations of interfacing with Membership Management module
-
-
-
