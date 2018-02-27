@@ -18,11 +18,11 @@ The contents in the wiki will be updated periodically when more info needs to be
 
 ## Application Library Use case scenarios
 
-### Use case scenario 1 - Explore and Download an Application (for Trial)
-
 A platform user wants to explore and search for a basic Ethereum wallet application from the Application Library and further customize it to meet its company's specific and unique need.
 
 Assumes that the company that the platform users belongs to has subscribed a standard service from Morpheus Labs BPaaS. The company has been given a number of platform users to be able to use the platform for Blockchain application development and testing. 
+
+### Use case scenario 1 - Explore and Download an Application (for Trial)
 
 1. A platform user logins to the Platform Dashboard
 1. Navigate to Application Library
@@ -48,6 +48,17 @@ Assumes that the company that the platform users belongs to has subscribed a sta
 1. Select an application to pulish
 1. In the popup window, fill in the application metadata, payment and promotion info, and submit publish request
 Morpheus Labs will receive and review the request based on predefined and published platform Application standards, once the Application publish request has been approved, the application will be listed in the Application Library.
+
+### Use case scenario 4 - Explore and Download an Application (for subcription)
+
+1. A platform user logins to the Platform Dashboard
+1. Navigate to Application Library
+1. Display the Application Library Dashboard (Applications are categorized by different types of blockchain, such as Ethereum, HyperLedger Fabric, NEM, Multichain, etc.)
+1. Explore applications and click an application to view the details about the application, rating of the publishers.
+1. Download for Subscription. Popup UI to show the payment info and ask for confirmation. The user confirms the subscription and download. Based on the application subscription price, MITx tokens will be transferred from user's wallet address to the publisher's wallet address.
+1. The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
+1. The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
+
 
 ## Design Explained
 
