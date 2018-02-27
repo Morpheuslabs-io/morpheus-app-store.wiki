@@ -6,4 +6,14 @@ The contents in the wiki will be updated periodically when more info needs to be
 
 The basic functions of the Application Library:
 
+* Publish Application
+* Download Application
+* Rating for Application, Publisher and Subscriber
+* List Applications
+* Search Applications
+* View Application Details
+* Token Payment
+* Token Exchange
+* Application Trial Management
 
+The basic use case scenarios of the Application Library:
