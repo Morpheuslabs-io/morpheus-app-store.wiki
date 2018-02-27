@@ -59,6 +59,16 @@ Morpheus Labs will receive and review the request based on predefined and publis
 1. The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
 1. The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
 
+### Use case scenario 5 - Convert from Trial to Subscription
+
+1. A platform user logins to the Platform Dashboard
+1. Navigate to Application Library
+1. The trial aplDisplay the Application Library Dashboard (Applications are categorized by different types of blockchain, such as Ethereum, HyperLedger Fabric, NEM, Multichain, etc.)
+1. Explore applications and click an application to view the details about the application, rating of the publishers.
+1. Download for Trial. The Application Library will record the user has downloaded the application for trial and start counting based on the trial duration set by the publisher for the application.
+1. The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
+1. The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
+
 
 ## Design Explained
 
