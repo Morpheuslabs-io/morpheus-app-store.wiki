@@ -18,7 +18,7 @@ The contents in the wiki will be updated periodically when more info needs to be
 
 ## Application Library Use case scenarios
 
-### Use case scenario 1 - Explore and Download an Application
+### Use case scenario 1 - Explore and Download an Application (for Trial)
 
 A platform user wants to explore and search for a basic Ethereum wallet application from the Application Library and further customize it to meet its company's specific and unique need.
 
@@ -32,9 +32,22 @@ Assumes that the company that the platform users belongs to has subscribed a sta
 1. The application will be downloaded to the user's repository or imported into user's workspace (that provides the blockchain application development tools and runtime environment)
 1. The platform user will start trying the application in the platform's CDE (Cloud Development Environment)
 
-### Use case scenario 2 - xxx
+### Use case scenario 2 - Search application
 
-### Use case scenario 3 - xxx
+1. A platform user logins to the Platform Dashboard
+1. Navigate to Application Library
+1. Display the Application Library Dashboard (Applications are categorized by different types of blockchain, such as Ethereum, HyperLedger Fabric, NEM, Multichain, etc.)
+1. Search application
+1. From the search result, select and click an application to view the details about the application, rating of the publishers.
+
+### Use case scenario 3 - Publish an Application
+
+1. A platform user logins to the Platform Dashboard
+1. Navigate to Application Library and select Publish button
+1. It will show the list of My Repositories available for publish (from My Repository)
+1. Select an application to pulish
+1. In the popup window, fill in the application metadata, payment and promotion info, and submit publish request
+Morpheus Labs will receive and review the request based on predefined and published platform Application standards, once the Application publish request has been approved, the application will be listed in the Application Library.
 
 ## Design Explained
 
