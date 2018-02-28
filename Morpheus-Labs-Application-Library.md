@@ -76,4 +76,5 @@ Morpheus Labs will receive and review the request based on predefined and publis
 
 * The smart contract will record the following info in the blockchain: publisher info including proof of expertise of publishers; published applications including metadata and price info; subscriber info;  application publish and subscribe transactions including token transactions;
 * The benefit of using the smart contract here: recorded data and smart contract conditions are immutable and transparent; secured payments using tokens
-* The smart contract will be implemented on Ethereum in the current design
+* The smart contract will be implemented on Ethereum in the current design.
+* ML sidechains will be implemented for better performance and scalability and also able to meet ML BPaaS specific needs.
