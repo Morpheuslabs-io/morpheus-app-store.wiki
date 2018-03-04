@@ -16,6 +16,9 @@ The contents in the wiki will be updated periodically when more info needs to be
 * Token Exchange
 * Application Trial Management
 
+## Additional Functions
+
+
 ## Application Library Use Case Scenarios
 
 A platform user wants to explore and search for a basic Ethereum wallet application from the Application Library and further customize it to meet its company's specific and unique need.
